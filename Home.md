@@ -11,4 +11,4 @@ Create a separate repository or work on the existing one
 Resolve the tasks (separate commit for each task)
 Deliver code base or provide us with access to the repository for review
 
-## Assignment details
+## [Assignment details](https://github.com/wayseven/angular/wiki/Assignment-details)
