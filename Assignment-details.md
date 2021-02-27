@@ -22,7 +22,7 @@ For express app API you will create two endpoints:
 
 You can copy and paste mock data in express app mock
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
 
 ### Task 2 - The app setup
 In this task, you need to set up an app with needed dependencies and set up a basic app layout.
