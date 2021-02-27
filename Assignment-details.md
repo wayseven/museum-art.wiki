@@ -2,9 +2,9 @@
 Create an app for previewing and editing art items info.
 
 ## Tasks
-1. [Express API app](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#express-api) 
-2. [App setup](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#angular-app-setup)
-3. [Service to consume](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#service-to-consume-data)
+1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details/Museum-art-preview-Task#express-api) 
+2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details/Museum-art-preview-Task#angular-app-setup)
+3. [Service to consume](https://github.com/wayseven/angular/wiki/Assignment-details/Museum-art-preview-Task#service-to-consume-data)
 4. [Tree component](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#tree-component)
 5. [Detail preview component](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#detail-preview-component)
 6. [Art preview page](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#art-preview-page)
