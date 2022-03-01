@@ -4,7 +4,7 @@
 * All individual tasks are designed in a manner that you can show the knowledge and skill level regarding the different aspects or problem type
 * You don't need to complete all tasks, but the ones you complete will be a base for the technical interview
 
-Note: At W7 we prefer Microsoft technologies and Angular on the majority of our projects
+_Note: At W7 we prefer Microsoft technologies and Angular on the majority of our projects_
 
 # How to approach after you receive the invitation
 * Give a rough estimate for items and communicate it via email
