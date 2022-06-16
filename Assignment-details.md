@@ -15,6 +15,18 @@ Create an MSSQL database called Museum with the following requirements:
 - collection can have multiple Items
 - each Item has a Name, Type (pottery, painting), Description and ImageUrl
 
+For database access, we recommend using EntityFramework ORM. Prepopulate data using SQL script or Seed method. Data should be something like a tree on a mock image.
+
+## Back-end Task 2 - API
+
+Create .NET Core Web API for Museum project. API should have 3 endpoints:
+- GetCollection - returns full collection tree with items
+- GetItem - returns only one item
+- UpdateItem - updates item
+Add server-side validation (custom or using a third-party library)
+
+Bonus: Add security using JWT Tokens or some other mechanism.
+
 # Front-end
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
