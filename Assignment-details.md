@@ -4,6 +4,12 @@ Create an app for previewing and editing art items info.
 # Back-end
 1. Database
 
+Create an MSSQL database called Museum with the following requirements:
+- each art collection can be part of another collection (tree-like structure)
+- each collection can have a Name and Type (museum, department)
+- collection can have multiple Items
+- each Item has a Name, Type (pottery, painting), Description and ImageUrl
+
 
 ## Tasks
 
