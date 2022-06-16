@@ -17,6 +17,8 @@ Create an MSSQL database called Museum with the following requirements:
 
 For database access, we recommend using EntityFramework ORM. Prepopulate data using SQL script or Seed method. Data should be something like a tree on a mock image.
 
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
+
 ## Back-end Task 2 - API
 
 Create .NET Core Web API for Museum project. API should have 3 endpoints:
@@ -27,13 +29,19 @@ Add server-side validation (custom or using a third-party library)
 
 Bonus: Add security using JWT Tokens or some other mechanism.
 
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
+
 ## Back-end Task 3 - Back-end architecture
 
 For backend architecture, we recommend you to use some good practices like CQRS, Repository pattern, etc.
 
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
+
 ## Back-end Task 4 - Caching mechanism (optional)
 
 Create caching mechanism using .NET Core MemoryCache. Extend repositories using Decorator Pattern to support caching.
+
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
 
 # Front-end
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
