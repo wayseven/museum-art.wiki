@@ -7,7 +7,8 @@
 
 _Note: At W7 we prefer Microsoft technologies and Angular on the majority of our projects_
 
-# How to approach after you receive the invitation
+# What to do next and approach
+* View Assignment details page
 * Give a rough estimate for items and communicate it via email
 * Create a separate repository or work on the existing one
 * Resolve the tasks (separate commit for each task)
