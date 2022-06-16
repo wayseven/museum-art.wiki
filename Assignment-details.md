@@ -54,7 +54,7 @@ For express app API you will create two endpoints:
 
 **NOTE**
 
-You can copy and paste mock data in express app mock
+You can copy and paste mock data in the express app mock
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
 
@@ -62,10 +62,10 @@ You can copy and paste mock data in express app mock
 In this task, you need to set up an app with needed dependencies and set up a basic app layout.
 
 Note:
-_In case if chosen technology is **Angular **we recommend that the app usees angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout._
+_In case if chosen technology is **Angular **we recommend that the app uses angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout._
 _In other cases, feel free to find a similar solution for the chosen technology._
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
 
 ## Front-end Task 3 - Consuming the data
 In this task, you need to add the capability to consume data the following actions:
