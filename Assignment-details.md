@@ -1,6 +1,8 @@
 # Intro
 Create an app for previewing and editing art items info.
 
+# Back-end
+
 ## Tasks
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
