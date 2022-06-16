@@ -2,6 +2,8 @@
 Create an app for previewing and editing art items info.
 
 # Back-end
+1. Database
+
 
 ## Tasks
 
