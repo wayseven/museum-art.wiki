@@ -27,6 +27,14 @@ Add server-side validation (custom or using a third-party library)
 
 Bonus: Add security using JWT Tokens or some other mechanism.
 
+## Back-end Task 3 - Back-end architecture
+
+For backend architecture, we recommend you to use some good practices like CQRS, Repository pattern, etc.
+
+## Back-end Task 4 - Caching mechanism (optional)
+
+Create caching mechanism using .NET Core MemoryCache. Extend repositories using Decorator Pattern to support caching.
+
 # Front-end
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
