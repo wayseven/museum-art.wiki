@@ -8,7 +8,7 @@
 _Note: At W7 we prefer Microsoft technologies and Angular on the majority of our projects_
 
 # What to do next
-* View Assignment details page
+* View [Assignment details](https://github.com/wayseven/museum-art/wiki#assignment-details) page
 * Give a rough estimate for items and communicate it via email
 * Create a separate repository or work on the existing one
 * Resolve the tasks (separate commit for each task)
