@@ -1,7 +1,7 @@
 # Intro
 Create an app for previewing and editing art items info.
 
-# Back-end Tasks
+# Back-end
 1. [Database](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [API](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
 3. [Back-end architecture](https://github.com/wayseven/angular/wiki/Assignment-details#task-3---consuming-the-data)
@@ -15,7 +15,7 @@ Create an MSSQL database called Museum with the following requirements:
 - collection can have multiple Items
 - each Item has a Name, Type (pottery, painting), Description and ImageUrl
 
-# Front-end Tasks
+# Front-end
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
 3. [Service to consume](https://github.com/wayseven/angular/wiki/Assignment-details#task-3---consuming-the-data)
