@@ -46,11 +46,13 @@ Create caching mechanism using .NET Core MemoryCache. Extend repositories using 
 # Front-end
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-2---the-app-setup)
-3. [Service to consume](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-3---consuming-the-data)
-4. [Tree component](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-4---using-the-local-storage)
-5. [Detail preview component](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-5---tree-component)
-6. [Art preview page](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-7---art-preview-page)
-7. [Edit details page](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-8---edit-details-page)
+3. [Consuming the data](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-3---consuming-the-data)
+4. [Using the local storage](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-4---using-the-local-storage)
+5. [Tree component](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-5---tree-component)
+6. [Detail preview component](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-6---detail-preview-component)
+7. [Art preview page](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-7---art-preview-page)
+8. [Edit details page](https://github.com/wayseven/angular/wiki/Assignment-details#front-end-task-8---edit-details-page)
+
 
 
 ## Front-end Task 1 - Express API
