@@ -78,7 +78,7 @@ _In other cases, feel free to find a similar solution for the chosen technology.
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
 ## Front-end Task 3 - Consuming the data
-In this task, you need to add the capability to consume data the following actions:
+In this task, you need to add the capability to consume data in the following actions:
 1. "getCollection"
 2. "getItemById"
 3. "updateItem"
@@ -103,7 +103,7 @@ Data for this component should be provided via the main service ("getCollection"
 **NOTE**
 
 Please pay attention to match filter combinations. I.e. if the filter type is "All" and the filter name can be found in both categories (painting or potteries - the type of the last node level), then the tree should be filtered on both types.
-But in case there is selected one type, other type items should be filtered out. I.e. if the filter type is "Painting" and filter name is "Engl", then only items with the type "painting" should be considered,
+But in case there is selected one type, other type items should be filtered out. I.e. if the filter type is "Painting" and the filter name is "Engl", then only items with the type "painting" should be considered,
 and items with other types should be filtered out.
 
 Mock for tree component:
@@ -112,7 +112,7 @@ Mock for tree component:
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
 ## Front-end Task 6 - Detail preview component
-In this task, you will create a Detail preview component, for previewing an item art data.
+In this task, you will create a Detail preview component, for previewing an item's art data.
 
 This component will show the following data:
 1. Art image
@@ -131,7 +131,7 @@ Mock for Detail preview component:
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
 ## Front-end Task 7 - Art preview page
-In this task, you will implement interaction between tree component and parent page and preview component.
+In this task, you will implement interaction between the tree component and parent page, and the preview component.
 
 By clicking an item in the tree component, the item gets highlighted and the details are shown in the preview component.
 
@@ -149,7 +149,7 @@ The layout for the edit form and preview component is split into two equal colum
 
 Edit form needs basic validation for inputs, an additional validation (like URL pattern) check is surplus. 
 
-After successfully save redirect the user to the "Art preview" page with the selected updated item for the tree and the preview component.
+After successfully saving, redirect the user to the "Art preview" page with the selected updated item for the tree and the preview component.
 
 Mock for the page:
 
