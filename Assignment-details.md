@@ -107,7 +107,7 @@ But in case there is selected one type, other type items should be filtered out.
 and items with other types should be filtered out.
 
 Mock for tree component:
-![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20component.jpg)
+![Tree component](https://github.com/wayseven/museum-art/blob/main/screen%20tree%20component.jpg)
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
@@ -126,7 +126,7 @@ In the case of the "Art preview" page, the component will show the "Edit" button
 Data for this component should be provided via the main service ("getItemById").
 
 Mock for Detail preview component:
-![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20component.jpg)
+![Detail preview component](https://github.com/wayseven/museum-art/blob/main/screen%20detail%20component.jpg)
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
@@ -137,7 +137,7 @@ By clicking an item in the tree component, the item gets highlighted and the det
 
 Mock for the page:
 
-![Art preview page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20art%20preview.jpg)
+![Art preview page](https://github.com/wayseven/museum-art/blob/main/screen%20art%20preview.jpg)
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
@@ -153,7 +153,7 @@ After successfully saving, redirect the user to the "Art preview" page with the 
 
 Mock for the page:
 
-![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit-preview%20details.jpg)
+![Edit detail page](https://github.com/wayseven/museum-art/blob/main/screen%20edit-preview%20details.jpg)
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
