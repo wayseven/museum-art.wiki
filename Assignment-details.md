@@ -25,7 +25,7 @@ Create an MSSQL database called Museum with the following requirements:
 7. [Edit details page](https://github.com/wayseven/angular/wiki/Assignment-details#task-7---art-preview-page)
 
 
-### Task 1 - Express API
+### Front-end Task 1 - Express API
 In order to consume data within the app, you will need to use an express app API and local storage combination.
 For express app API you will create two endpoints:
 
@@ -38,7 +38,7 @@ You can copy and paste mock data in express app mock
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
 
-### Task 2 - The app setup
+### Front-end Task 2 - The app setup
 In this task, you need to set up an app with needed dependencies and set up a basic app layout.
 
 Note:
@@ -47,19 +47,19 @@ _In other cases, feel free to find a similar solution for the chosen technology.
 
 [to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
 
-### Task 3 - Consuming the data
+### Front-end Task 3 - Consuming the data
 In this task, you need to add the capability to consume data the following actions:
 1. "getCollection"
 2. "getItemById"
 3. "updateItem"
 
-### Task 4 - Using the local storage
+### Front-end Task 4 - Using the local storage
 Once data are consumed by the app via express API, you need to store them in local storage. 
 So in order to consume data, the app needs first to check local storage, and if there is no data to call an API endpoint.
 
 [to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
 
-### Task 5 - Tree component
+### Front-end Task 5 - Tree component
 In this task, you will need to create a tree component for filtering museum art information.
 
 This component will filter art info by the next filters:
@@ -79,7 +79,7 @@ Mock for tree component:
 
 [to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
 
-### Task 6 - Detail preview component
+### Front-end Task 6 - Detail preview component
 In this task, you will create a Detail preview component, for previewing an item art data.
 
 This component will show the following data:
@@ -98,7 +98,7 @@ Mock for Detail preview component:
 
 [to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
 
-### Task 7 - Art preview page
+### Front-end Task 7 - Art preview page
 In this task, you will implement interaction between tree component and parent page and preview component.
 
 By clicking an item in the tree component, the item gets highlighted and the details are shown in the preview component.
@@ -109,7 +109,7 @@ Mock for the page:
 
 [to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
 
-### Task 8 - Edit details page
+### Front-end Task 8 - Edit details page
 In this task, you will implement editing and storing updated item data.
 By accessing the page user will get a pre-populated form with the item data, on one side, and on the other side user will get a preview of the current state.
 
