@@ -1,7 +1,7 @@
 # General notes for the candidates:
 * You are free to choose the desired framework, tools, and technologies
 * Invest as much time as you feel is appropriate, but submit whatever is done in 5 days after receiving this assignment
-* Depending on the role you are applying to and your experience, you can solve the tasks selectively on the front-end/back-end and other levels
+* Depending on the role you are applying to and your experience and seniority, you can solve the tasks selectively on the front-end/back-end and other levels
 * All individual tasks are designed in a manner that you can show the knowledge and skill level regarding the different aspects or problem type
 * You don't need to complete all tasks, but the ones you complete will be a base for the technical interview
 
