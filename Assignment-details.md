@@ -5,7 +5,7 @@ Create an app for previewing and editing art items info.
 1. [Database](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [API](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
 3. [Back-end architecture](https://github.com/wayseven/angular/wiki/Assignment-details#task-3---consuming-the-data)
-4. [Optional](https://github.com/wayseven/angular/wiki/Assignment-details#task-4---using-the-local-storage)
+4. [Caching mechanism (optional)](https://github.com/wayseven/angular/wiki/Assignment-details#task-4---using-the-local-storage)
 
 # Front-end Tasks
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
