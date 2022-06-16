@@ -1,8 +1,8 @@
 # Intro
 Create an app for previewing and editing art items info.
 
-# Back-end
-##Tasks
+# Back-end Tasks
+
 1. Database
 ## Tasks
 1. [Database](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
