@@ -83,6 +83,8 @@ In this task, you need to add the capability to consume data the following actio
 2. "getItemById"
 3. "updateItem"
 
+[to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
+
 ## Front-end Task 4 - Using the local storage
 Once data are consumed by the app via express API, you need to store them in local storage. 
 So in order to consume data, the app needs first to check local storage, and if there is no data to call an API endpoint.
