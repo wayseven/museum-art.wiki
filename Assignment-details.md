@@ -157,11 +157,11 @@ Mock for the page:
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#front-end)
 
-## Testing
+# Testing
 Testing is not mandatory but it will be a great surplus.
 
 
-## License 
+# License 
 [Wayseven](https://wayseven.com)
 
 [to the top](https://github.com/wayseven/angular/wiki/Assignment-details#intro)
