@@ -7,6 +7,14 @@ Create an app for previewing and editing art items info.
 3. [Back-end architecture](https://github.com/wayseven/angular/wiki/Assignment-details#task-3---consuming-the-data)
 4. [Caching mechanism (optional)](https://github.com/wayseven/angular/wiki/Assignment-details#task-4---using-the-local-storage)
 
+## Back-end Task 1 - Database
+
+Create an MSSQL database called Museum with the following requirements:
+- each art collection can be part of another collection (tree-like structure)
+- each collection can have a Name and Type (museum, department)
+- collection can have multiple Items
+- each Item has a Name, Type (pottery, painting), Description and ImageUrl
+
 # Front-end Tasks
 1. [Express API app](https://github.com/wayseven/angular/wiki/Assignment-details#task-1---express-api) 
 2. [App setup](https://github.com/wayseven/angular/wiki/Assignment-details#task-2---the-app-setup)
